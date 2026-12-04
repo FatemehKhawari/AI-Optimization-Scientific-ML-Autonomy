@@ -1,0 +1,252 @@
+# AI, Optimization, Scientific Machine Learning & Autonomy Roadmap
+
+## Objective
+
+Develop advanced knowledge and practical research skills at the intersection of mathematical optimization, artificial intelligence, scientific computing, and autonomous systems.
+
+The roadmap progresses from deep learning foundations toward research-level algorithm development and applications in scientific and aerospace systems.
+
+---
+
+## Phase 03 — Deep Learning and PyTorch
+
+**Objective:** Understand the mathematical and computational foundations of neural networks and implement deep learning models.
+
+### Topics
+- Artificial neurons and perceptrons
+- Neural network architectures and layers
+- Weights, biases, and activation functions
+- Forward propagation and loss functions
+- Backpropagation and the chain rule
+- Automatic differentiation
+- Gradient descent and stochastic gradient descent
+- Momentum, Adam, and AdamW
+- Learning rate schedules
+- Regularization and validation
+- Convolutional Neural Networks (CNNs)
+- RNNs, LSTMs, and GRUs
+- Attention mechanisms and Transformers
+- PyTorch fundamentals
+
+### Projects
+1. Implement a neural network from scratch using NumPy.
+2. Build neural networks using PyTorch.
+3. Compare optimization algorithms in neural network training.
+4. Implement and analyze selected deep learning architectures.
+
+---
+
+## Phase 04 — Mathematical Optimization for Machine Learning
+
+**Objective:** Study and implement optimization algorithms used in machine learning, with particular emphasis on convergence, computational efficiency, and non-convex optimization.
+
+### Topics
+- Gradient Descent and Stochastic Gradient Descent
+- Mini-batch optimization
+- Newton's Method
+- Quasi-Newton methods
+- BFGS and L-BFGS
+- Conjugate Gradient
+- Trust-region methods
+- Momentum and Nesterov acceleration
+- AdaGrad, RMSProp, Adam, and AdamW
+- Variance reduction methods
+- Constrained optimization
+- Non-convex optimization
+- Convergence analysis
+- Optimization of neural networks
+
+### Projects
+1. Compare Gradient Descent, Newton, BFGS, and L-BFGS.
+2. Investigate quasi-Newton methods for neural network training.
+3. Benchmark optimization algorithms on high-dimensional functions.
+4. Explore Bayesian optimization using Gaussian Processes.
+
+---
+
+## Phase 05 — Advanced Learning Methods
+
+**Objective:** Understand advanced learning frameworks and probabilistic approaches to machine learning.
+
+### Topics
+
+**Online Learning**
+- Online learning algorithms
+- Regret analysis
+- Non-stationary environments
+
+**Energy-Based Models**
+- Energy functions
+- Boltzmann distributions
+- Partition functions
+- Likelihood and sampling
+- Markov Chain Monte Carlo (MCMC)
+- Langevin dynamics
+
+**Reinforcement Learning**
+- Markov Decision Processes
+- Bellman equations
+- Q-learning
+- Policy gradients
+- Actor-Critic methods
+- PPO and SAC
+
+**Generative Models**
+- Generative Adversarial Networks (GANs)
+- Variational Autoencoders (VAEs)
+- Normalizing flows
+- Diffusion models
+
+### Projects
+1. Implement an online learning algorithm.
+2. Explore energy-based models and sampling.
+3. Develop a reinforcement learning agent.
+4. Implement and compare generative models.
+
+---
+
+## Phase 06 — Scientific Machine Learning
+
+**Objective:** Combine mathematical modeling, numerical analysis, and machine learning to solve scientific and physical problems.
+
+### Topics
+- Ordinary Differential Equations (ODEs)
+- Partial Differential Equations (PDEs)
+- Initial and boundary conditions
+- Numerical methods for differential equations
+- Euler and Runge–Kutta methods
+- Finite Difference Methods
+- Inverse problems
+- Automatic differentiation
+- Physics-Informed Neural Networks (PINNs)
+- DeepONet
+- Fourier Neural Operators
+
+### Projects
+1. Solve an ODE analytically, numerically, and using a PINN.
+2. Implement a PINN for the one-dimensional heat equation.
+3. Estimate unknown physical parameters using inverse problems.
+4. Explore neural operators for scientific problems.
+
+---
+
+## Phase 07 — Control, Autonomy, and Aerospace Systems
+
+**Objective:** Apply mathematical modeling, optimization, and estimation methods to dynamic and autonomous systems.
+
+### Topics
+- Dynamical systems
+- State-space representations
+- Feedback control
+- Stability analysis
+- Controllability and observability
+- Linear Quadratic Regulator (LQR)
+- Kalman Filter and Extended Kalman Filter (EKF)
+- Path planning: Dijkstra, A*, RRT, and RRT*
+- Optimal control
+- Model Predictive Control (MPC)
+- Trajectory optimization
+- Spacecraft and vehicle dynamics
+- Physical and operational constraints
+
+### Projects
+1. Simulate a dynamical system.
+2. Implement a Kalman filter for state estimation.
+3. Develop a trajectory optimization method.
+4. Explore autonomous vehicle control.
+5. Investigate spacecraft trajectory optimization.
+
+---
+
+## Phase 08 — World Models and Intelligent Autonomous Systems
+
+**Objective:** Understand how intelligent systems learn representations of their environments, predict future states, and use predictions for planning.
+
+### Topics
+- System identification
+- Learning dynamical models
+- Neural prediction models
+- Uncertainty estimation
+- Model-based reinforcement learning
+- World models
+- Planning using learned dynamics
+- Action-observation-update cycles
+
+### Projects
+1. Learn the dynamics of a simulated system.
+2. Predict future states using neural networks.
+3. Implement a model-based reinforcement learning approach.
+4. Explore planning using learned world models.
+
+---
+
+## Phase 09 — Research-Level Projects and PhD Preparation
+
+**Objective:** Develop the ability to conduct independent research in mathematical optimization, machine learning, and scientific computing.
+
+### Topics
+- Scientific literature review
+- Research problem formulation
+- Mathematical algorithm development
+- Reproduction of published results
+- Experimental design
+- Baseline comparisons
+- Ablation studies
+- Statistical evaluation
+- Reproducibility
+- Scientific writing and research communication
+
+### Potential Research Directions
+- Quasi-Newton methods for deep learning
+- Stochastic optimization algorithms
+- Optimization of Physics-Informed Neural Networks
+- Bayesian and bilevel optimization
+- Learned optimal control
+- Model-based reinforcement learning
+- Optimization for autonomous systems
+
+### Final Projects
+1. Reproduce a published research paper.
+2. Investigate an open research problem.
+3. Develop and evaluate an improved mathematical algorithm.
+4. Prepare a reproducible research project and technical report.
+
+---
+
+## Integrated Research Priorities
+
+The three central research priorities are:
+
+1. **Scientific Machine Learning:** Mathematical and computational methods for scientific and physical problems.
+2. **Optimization for AI:** Developing and analyzing mathematical optimization algorithms for machine learning.
+3. **World Models and Autonomous Systems:** Learning, prediction, planning, and intelligent decision-making in dynamic environments.
+
+## Portfolio Development
+
+The repository will progressively include:
+
+- Mathematical derivations and theoretical explanations.
+- Python implementations from scratch.
+- Machine learning and deep learning experiments.
+- Numerical benchmarks and algorithm comparisons.
+- Scientific visualizations.
+- Research paper reproductions.
+- Independent research projects.
+
+## Estimated Study Schedule
+
+The following estimates assume approximately 10–12 focused study hours per week.
+
+| Phase | Estimated Duration |
+|---|---|
+| Phase 03 | 6–8 weeks |
+| Phase 04 | 8–10 weeks |
+| Phase 05 | 8–10 weeks |
+| Phase 06 | 8–10 weeks |
+| Phase 07 | 10–12 weeks |
+| Phase 08 | 6–8 weeks |
+| Phase 09 | 12–16+ weeks |
+
+The phases may overlap depending on mathematical prerequisites, project complexity, and research interests.
+
+**Overall estimated duration: 12–18
